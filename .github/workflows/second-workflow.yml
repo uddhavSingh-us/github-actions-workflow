@@ -1,0 +1,17 @@
+name: Second workflow
+on: push
+
+jobs:
+  hello-job:
+   runs-on: ubuntu-latest
+   steps:
+      - name: Welcom second job
+        run: echo "hello, welcome to the second job."
+      - name: secpnd job second thing second
+        run : echo "second thing second don't you tell me what you thinking."
+
+  bye-job:
+    runs-on: ubuntu-latest
+    steps:
+       - name: Bye job for practice
+         run: echo "Bye Bye job not dai dai"
